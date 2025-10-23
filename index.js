@@ -1,2 +1,2 @@
-const name = "Maxmillian";
+const name = "Maxmillian, and Philemon";
 console.log(name);
